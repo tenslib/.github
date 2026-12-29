@@ -1,5 +1,4 @@
-Libraries for running language models on your own computer, from your own code. They're written in Rust, and there are Python and
-Node versions too.
+Libraries for running language models from your own code. Rust/Python/Node.
 
 **Which one do you want?**
 
